@@ -5,7 +5,7 @@
  * Port of the Java decoder (log10x-decoder-java).
  *
  * @author Dor Levi (original Java), ported to JavaScript
- * @license Apache-2.0
+ * @license MIT
  */
 
 // ─── Constants ───────────────────────────────────────────────────────────────
