@@ -2,13 +2,15 @@
 
 [![License](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
 
-Decodes [Log10x compact log events](https://doc.log10x.com/run/transform/#encoding) back to their original text.
+Decodes [Log10x compact log events](https://doc.log10x.com/run/transform/#compact) back to their original text.
 
 ## Installation
 
 ```bash
 npm install github:log-10x/log10x-decoder-js
 ```
+
+The package is an ES module. Use it from an `.mjs` file, or set `"type": "module"` in `package.json`.
 
 ## Usage
 
@@ -41,7 +43,7 @@ npm test
 
 ## Documentation
 
-- [Encoding and decoding](https://doc.log10x.com/run/transform/#encoding)
+- [Encoding and decoding](https://doc.log10x.com/run/transform/#compact)
 - [Log10x documentation](https://doc.log10x.com)
 - Java library and CLI: [log10x-decoder-java](https://github.com/log-10x/log10x-decoder-java)
 
